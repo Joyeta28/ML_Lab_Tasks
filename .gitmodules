@@ -1,3 +1,6 @@
 [submodule "reproduction_1"]
 	path = reproduction_1
 	url = https://github.com/Arifa-Ripa/ML_Lab.git
+[submodule "reproduction_2"]
+	path = reproduction_2
+	url = https://github.com/Joyeta28/ML_Lab.git
